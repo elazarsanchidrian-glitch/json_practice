@@ -1,0 +1,25 @@
+{
+    "cats": [
+        {
+            "name": "Vasya",
+            "gender": "male",
+            "age": 8,
+            "color": "black and white",
+            "breed": "cow cat domestic shorthair"
+        },
+        {
+            "name": "Buba",
+            "gender": "female",
+            "age": 15,
+            "color": "tri-color",
+            "breed": "classic persian"
+        },
+        {
+            "name": "Musik",
+            "gender": "male",
+            "age": 5,
+            "color": "grey tabby",
+            "breed": "tabby"
+        }
+    ]
+}
