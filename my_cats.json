@@ -20,6 +20,13 @@
             "age": 5,
             "color": "grey tabby",
             "breed": "tabby"
+        },
+        {
+            "name": "Chebik",
+            "gender": "male",
+            "age": 5,
+            "color": "brown tabby",
+            "breed": "medium long haired tabby"
         }
     ]
 }
